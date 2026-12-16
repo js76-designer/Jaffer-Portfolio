@@ -17,7 +17,7 @@ export const personalInfo = {
   linkedin: 'https://www.linkedin.com/in/mohammed-jaffer-sadique-m-i-500ab0290',
   githubUsername: 'js76-designer',
   githubUrl: 'https://github.com/js76-designer',
-  resumeUrl: '/JAFFER_Resume.pdf',
+  resumeUrl: `${import.meta.env.BASE_URL}JAFFER_Resume.pdf`,
   resumeDownloadName: 'JAFFER Resume.pdf',
   summary:
     'Computer Science undergraduate specializing in AI/ML (CGPA: 8.03), with strong foundations in Python, databases, and core ML concepts. Experienced in building end-to-end AI/ML solutions and full-stack web apps, with a 1st-place finish at a national-level hackathon.',
